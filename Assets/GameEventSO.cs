@@ -6,6 +6,8 @@ public class GameEventSO : ScriptableObject
     public float maxHealth = 100f;
     public float currentHealth = 100f;
 
+    public bool IsGameOver => currentHealth <= 0f;
+
 // Reset health
     public void ResetHealth()
     {

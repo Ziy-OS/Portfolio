@@ -71,7 +71,7 @@ public class PlayerMovement : MonoBehaviour
     void Update()
     {
 
-        Debug.Log("Crouching: " + crouching);
+        //Debug.Log("Crouching: " + crouching);
         
         // Check if Left Shift is currently being held
         sprinting = Keyboard.current != null &&

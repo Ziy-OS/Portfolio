@@ -245,6 +245,16 @@ public class TelekinesisController : MonoBehaviour
         rb.useGravity = originalUseGravity; // restores original gravity setting
         rb.linearVelocity = Vector3.zero;
 
+        // for noise emitter
+        GrabbableObject grabbable =
+            currentObject.GetComponent<GrabbableObject>();
+
+        if (grabbable != null)
+        {
+            grabbable.ArmForThrow();
+        }
+
+        // apply throwing force
         rb.AddForce(
             playerCamera.transform.forward * throwForce,
             ForceMode.Impulse
