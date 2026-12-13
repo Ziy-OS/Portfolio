@@ -90,6 +90,33 @@ https://play.unity.com/en/games/1d09f0ff-bf1c-44cc-98fe-7550769dad40/catastrophe
 4. Open the project using Unity 6.3
 5. Press Play in the Unity Editor
 
+## Credits and References
+### Models
+Southport Art Studio. (2023, October 4). Little cat [3D model]. Sketchfab. https://sketchfab.com/3d-models/little-cat-1e6f360989b04b53a393f398d5372205 
+
+CUTES Part One by J-Toastie [CC-BY] via Poly Pizza
+
+### Animations (all from Mixamo, applied to Little Cat)
+Crouch Idle, Walk Crouch Forward Right, Walking, Fast Run
+
+### Audio
+apinasaundi. (2017, October 26). found matress hit [Sound effect]. Freesound. https://freesound.org/people/apinasaundi/sounds/405705/
+
+Botha9johann. (2015, October 29). Glass plate lands on floor [Sound effect]. Freesound. https://freesound.org/people/botha9johann/sounds/326669/ 
+
+InspectorJ. (2018, January 12). Cat, Screaming, A.wav [Sound effect]. Freesound. https://freesound.org/people/InspectorJ/sounds/415209/ 
+
+Meditation Ambience SFX. (2022, June 30). COFFEE CUP SOUNDS EFFECTS SLIDING, PUT DOWN [Video]. YouTube. https://www.youtube.com/watch?v=A2zba7hIDtc 
+
+### Software and packages
+Unity 6.3 LTS (6000.3.10f1); Cinemachine; Input System; ProBuilder.
+
+### License note
+Mixamo characters and animations are used under Adobe’s Mixamo terms (free for use in projects with an Adobe account).
+
+
+
+
 
 
 
