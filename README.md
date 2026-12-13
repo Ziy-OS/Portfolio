@@ -9,6 +9,9 @@ A third-person cat stealth game where you play as a cat trying not to get caught
 ## Gameplay Preview
 
 **Player Movement**
+Walk
+![Walk](GIFs/Walk.gif)
+
 
 **Core Mechanics**
 
