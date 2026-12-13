@@ -1,19 +1,67 @@
-## CATastrophe
+# CATastrophe
 
 A third-person cat stealth game where you play as a cat trying not to get caught by the workers. The goal is to reach the cat's bed on the third floor. Use movement, stealth, and telekinesis to avoid and distract the Café workers.
 
 ## Technical Overview
 **Engine:** Unity 6.3
+
 **Programming Language:** C#
 
 ## Gameplay Preview
 
-**Player Movement**
-Walk
-![Walk](GIFs/Walk.gif)
+### Player Movement
+
+Navigate the Café and find a route to the objective.
+
+Walk - WASD
+
+<img src="GIFs/Walk.gif" width="300">
+
+Sprint - SHIFT
+
+<img src="GIFs/Sprint.gif" width="300">
+
+Jump - SPACE
+
+<img src="GIFs/Jump.gif" width="300">
+
+Crouch - C
+
+<img src="GIFs/Crouch.gif" width="300">
 
 
-**Core Mechanics**
+### Telekinesis
+
+Target nearby objects (turn cyan when selected), grab them, hold them for a limited time, and throw them to distract Workers.
+
+Grab - E
+
+<img src="GIFs/Grab.gif" width="300">
+
+Hold
+
+<img src="GIFs/Hold.gif" width="300">
+
+Throw - Q
+
+<img src="GIFs/Throw.gif" width="300">
+
+
+### Enemy States
+
+Enemies use NavMesh to navigate and player detection to patrol the environment and chase the cat when spotted. Thrown objects generate noise that can attract enemies. They will investigate noise before returning to patrol.
+
+Patrol
+
+<img src="GIFs/EnemyPatrol.gif" width="300">
+
+Chase
+
+<img src="GIFs/EnemyChase.gif" width="300">
+
+Investigate
+
+<img src="GIFs/EnemyInvestigate.gif" width="300">
 
 ## Architecture Summary
 This project uses component-based architecture. Individual scripts are responsible for specific gameplay systems.
@@ -28,6 +76,9 @@ This project uses component-based architecture. Individual scripts are responsib
 | Health & Energy | Both systems use ScriptableObjects to store and update the player's health or energy respectively |
 | Health Trigger | Detects a collision with the player's collider and the collider of the GameObject it is attached to (Player-Worker) and applies damage |
 | Victory / Loss UI | Displays victory panel when the player reaches the bed or loss panel if the player's health reaches zero |
+
+## Running The Build
+
 
 
 
