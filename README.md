@@ -78,7 +78,7 @@ This project uses component-based architecture. Individual scripts are responsib
 | Victory / Loss UI | Displays victory panel when the player reaches the bed or loss panel if the player's health reaches zero |
 
 ## Running The Build
-## Option 1: Unity Play
+### Option 1: Unity Play
 Use the link below:
 
 ### Option 2: Opening the Unity Project
