@@ -81,6 +81,8 @@ This project uses component-based architecture. Individual scripts are responsib
 ### Option 1: Unity Play
 Use the link below:
 
+https://play.unity.com/en/games/1d09f0ff-bf1c-44cc-98fe-7550769dad40/catastrophe-wip 
+
 ### Option 2: Opening the Unity Project
 1. Download or clone the project repository
 2. Open Unity Hub
